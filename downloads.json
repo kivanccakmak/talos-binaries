@@ -1,5 +1,42 @@
 [
   {
+    "tag_name": "v2.2.241",
+    "name": "Talos Desktop 2.2.241",
+    "body": "Talos Desktop 2.2.241 (Linux x64), source f1c4d7a16",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-19T17:22:19Z",
+    "assets": [
+      {
+        "id": 906924676,
+        "name": "latest-linux.yml",
+        "label": "",
+        "size": 536,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.241/latest-linux.yml",
+        "digest": "sha256:ca75553c5a531cb5b8930d71d8f5345749a82ebb3ec989387bad2dd4be76829a"
+      },
+      {
+        "id": 906924677,
+        "name": "Talos-2.2.241-amd64.deb",
+        "label": "",
+        "size": 213180804,
+        "content_type": "application/x-debian-package",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.241/Talos-2.2.241-amd64.deb",
+        "digest": "sha256:e5900337c3cd2b93cd86cb86f839cb06691f2756511a0c5886ef06499c4b0b6c"
+      },
+      {
+        "id": 906924679,
+        "name": "Talos-2.2.241-x86_64.AppImage",
+        "label": "",
+        "size": 263286366,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.241/Talos-2.2.241-x86_64.AppImage",
+        "digest": "sha256:1557f8c78c9997b1785f15f02406820fa04f10ca46147fc7c9140490f4115f06"
+      }
+    ]
+  },
+  {
     "tag_name": "v2.2.240",
     "name": "Talos Desktop 2.2.240",
     "body": "Talos Desktop 2.2.240 (Linux x64), source 5f2a3093b",
