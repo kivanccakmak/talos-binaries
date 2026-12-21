@@ -1,5 +1,42 @@
 [
   {
+    "tag_name": "v2.2.247",
+    "name": "Talos Desktop 2.2.247",
+    "body": "Talos Desktop 2.2.247: staged automatic desktop update release.",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-12-21T18:57:07Z",
+    "assets": [
+      {
+        "id": 917373971,
+        "name": "Talos-2.2.247-x86_64.AppImage",
+        "label": "",
+        "size": 263491669,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.247/Talos-2.2.247-x86_64.AppImage",
+        "digest": "sha256:35ef41be7aaf95c8913c0242fd54a13bef5d8a0f5a5b8c334128aaec20d1ecb2"
+      },
+      {
+        "id": 917373973,
+        "name": "latest-linux.yml",
+        "label": "",
+        "size": 536,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.247/latest-linux.yml",
+        "digest": "sha256:2c4db747a615aa28eb7dd6e179f71f1336423a5f6e1421cf469348bc2b879dbf"
+      },
+      {
+        "id": 917395270,
+        "name": "Talos-2.2.247-amd64.deb",
+        "label": "",
+        "size": 213354508,
+        "content_type": "application/x-debian-package",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v2.2.247/Talos-2.2.247-amd64.deb",
+        "digest": "sha256:67bdffe9b2a8eb769f864c2b4b0c2d50d1e98291ba93271ac544640903075ed9"
+      }
+    ]
+  },
+  {
     "tag_name": "v2.2.244",
     "name": "Talos Desktop 2.2.244",
     "body": "Talos Desktop 2.2.244: staged automatic desktop update release.",
@@ -12878,6 +12915,60 @@
     "published_at": "2026-09-28T10:52:46Z",
     "assets": [
       {
+        "id": 595182757,
+        "name": "bootstrap-pi.sh",
+        "label": "",
+        "size": 7534,
+        "content_type": "application/x-sh",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/bootstrap-pi.sh",
+        "digest": "sha256:c4c65108a6d340af1dc265265c8589a789a7c357833a2da85baa1c6c08ca9e91"
+      },
+      {
+        "id": 595182756,
+        "name": "edge.example.json",
+        "label": "",
+        "size": 12454,
+        "content_type": "application/json",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/edge.example.json",
+        "digest": "sha256:15f803dea4191f2fcfe3991c392c9168d6bd987d5b6aa2327f02b73a20694fb6"
+      },
+      {
+        "id": 595182670,
+        "name": "install.sh",
+        "label": "",
+        "size": 4023,
+        "content_type": "application/x-sh",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/install.sh",
+        "digest": "sha256:e4f99359f871e700c36aff170305a261ca3921534e73429e2f729e8d4ed787e9"
+      },
+      {
+        "id": 595181991,
+        "name": "SHA256SUMS",
+        "label": "",
+        "size": 602,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/SHA256SUMS",
+        "digest": "sha256:fd3a97add7e30e0a9e9c12554d1578ad5c542ac96b79e823eb454c206bd0123d"
+      },
+      {
+        "id": 595180498,
+        "name": "tedge-darwin-amd64",
+        "label": "",
+        "size": 13350944,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge-darwin-amd64",
+        "digest": "sha256:20c7b476d62db3a371e7b38e42b9c511761d6e78f792d81c56a99b2e47981085"
+      },
+      {
+        "id": 595180508,
+        "name": "tedge-darwin-arm64",
+        "label": "",
+        "size": 12459874,
+        "content_type": "application/octet-stream",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge-darwin-arm64",
+        "digest": "sha256:a2f06af07467b7dd8507dfd61a66a902e2a0d4759d17a1470b5538ef3892ce39"
+      },
+      {
         "id": 595180494,
         "name": "tedge-linux-amd64",
         "label": "",
@@ -12896,15 +12987,6 @@
         "digest": "sha256:d36d3aa0883bc10d4d3ed8ae0f8ee4182e50a1a479e3e701b9904d764674e32e"
       },
       {
-        "id": 595180498,
-        "name": "tedge-darwin-amd64",
-        "label": "",
-        "size": 13350944,
-        "content_type": "application/octet-stream",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge-darwin-amd64",
-        "digest": "sha256:20c7b476d62db3a371e7b38e42b9c511761d6e78f792d81c56a99b2e47981085"
-      },
-      {
         "id": 595180503,
         "name": "tedge-linux-armv7",
         "label": "",
@@ -12912,15 +12994,6 @@
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge-linux-armv7",
         "digest": "sha256:ea5bf7ed96e56d270967ec6c7247b5b4f16990bf0f1e7095195fd43c4f442f2f"
-      },
-      {
-        "id": 595180508,
-        "name": "tedge-darwin-arm64",
-        "label": "",
-        "size": 12459874,
-        "content_type": "application/octet-stream",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge-darwin-arm64",
-        "digest": "sha256:a2f06af07467b7dd8507dfd61a66a902e2a0d4759d17a1470b5538ef3892ce39"
       },
       {
         "id": 595181641,
@@ -12941,24 +13014,6 @@
         "digest": "sha256:846247ac2e4371b21a724c11be69e81d3c307a04cf7da5628525b8ae10b3c3dd"
       },
       {
-        "id": 595181991,
-        "name": "SHA256SUMS",
-        "label": "",
-        "size": 602,
-        "content_type": "application/octet-stream",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/SHA256SUMS",
-        "digest": "sha256:fd3a97add7e30e0a9e9c12554d1578ad5c542ac96b79e823eb454c206bd0123d"
-      },
-      {
-        "id": 595182670,
-        "name": "install.sh",
-        "label": "",
-        "size": 4023,
-        "content_type": "application/x-sh",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/install.sh",
-        "digest": "sha256:e4f99359f871e700c36aff170305a261ca3921534e73429e2f729e8d4ed787e9"
-      },
-      {
         "id": 595182671,
         "name": "tedge@.service",
         "label": "",
@@ -12966,6 +13021,15 @@
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge%40.service",
         "digest": "sha256:80c6ea311c7c7fb6ce39000770e15ce03cfa041108b407424795bc7510940772"
+      },
+      {
+        "id": 595182674,
+        "name": "tedge_0.2.10_amd64.deb",
+        "label": "",
+        "size": 6202946,
+        "content_type": "application/x-debian-package",
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge_0.2.10_amd64.deb",
+        "digest": "sha256:0f8628ee379934b247f97f4d455153dd1cebf0f25a0baa5771372468c6eddeb4"
       },
       {
         "id": 595182672,
@@ -12984,33 +13048,6 @@
         "content_type": "application/x-debian-package",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge_0.2.10_armhf.deb",
         "digest": "sha256:b9cd5e1280a366f8064afcb6fcd7e8217b1887c174645d473039a9e7f37cc147"
-      },
-      {
-        "id": 595182674,
-        "name": "tedge_0.2.10_amd64.deb",
-        "label": "",
-        "size": 6202946,
-        "content_type": "application/x-debian-package",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/tedge_0.2.10_amd64.deb",
-        "digest": "sha256:0f8628ee379934b247f97f4d455153dd1cebf0f25a0baa5771372468c6eddeb4"
-      },
-      {
-        "id": 595182756,
-        "name": "edge.example.json",
-        "label": "",
-        "size": 12454,
-        "content_type": "application/json",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/edge.example.json",
-        "digest": "sha256:15f803dea4191f2fcfe3991c392c9168d6bd987d5b6aa2327f02b73a20694fb6"
-      },
-      {
-        "id": 595182757,
-        "name": "bootstrap-pi.sh",
-        "label": "",
-        "size": 7534,
-        "content_type": "application/x-sh",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/v0.2.10/bootstrap-pi.sh",
-        "digest": "sha256:c4c65108a6d340af1dc265265c8589a789a7c357833a2da85baa1c6c08ca9e91"
       }
     ]
   },
