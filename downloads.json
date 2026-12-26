@@ -8237,52 +8237,52 @@
     "published_at": "2026-10-13T19:12:24Z",
     "assets": [
       {
-        "id": 876468011,
+        "id": 948897087,
         "name": "InRelease",
         "label": "",
         "size": 1487,
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/InRelease",
-        "digest": "sha256:604e77daee0aa445e64295bcef0f286ec2dba717e3706fe9d206c5f4a21221b5"
+        "digest": "sha256:0dea930f5925180c34582b180600a23db60fba0c910193d0544e855e41173d38"
       },
       {
-        "id": 876468008,
+        "id": 948897084,
         "name": "Packages",
         "label": "",
-        "size": 4580,
+        "size": 4517,
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/Packages",
-        "digest": "sha256:e42527cb2d5f921b5cd91926c6dc4755b4277fd840edc1f741cbb3ea2421126d"
+        "digest": "sha256:1e9ba951620ec5ac26fdb060fe25290e89bb33e77ae1332f30196b46f420553f"
       },
       {
-        "id": 876468012,
+        "id": 948897090,
         "name": "Packages.gz",
         "label": "",
-        "size": 1640,
+        "size": 1627,
         "content_type": "application/gzip",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/Packages.gz",
-        "digest": "sha256:1df7b081c0607d1942ac79129d60485dfba641fb16541ce637432b9114b37d21"
+        "digest": "sha256:403e78581de47b4050d3bbc6cc8932bed95dea124b66378dcda04bfd05d76851"
       },
       {
-        "id": 876468016,
+        "id": 948897083,
         "name": "Release",
         "label": "",
         "size": 576,
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/Release",
-        "digest": "sha256:25ece9ae764dab144f0f4639b20eb825421aa51f2477751fc17fe9d41a858134"
+        "digest": "sha256:540211a65b7e94e64d6031d8aa11a705678f7b5c088bbafe9fa3154379bce0f7"
       },
       {
-        "id": 876468013,
+        "id": 948897078,
         "name": "Release.gpg",
         "label": "",
         "size": 862,
         "content_type": "application/octet-stream",
         "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/Release.gpg",
-        "digest": "sha256:483ecd0523a64da47bfbbb1a17a3ebe0714a68d564c0471febba02a82389f73c"
+        "digest": "sha256:e83de5d0fbe218a71fb4c9bf50de5db16c290e874c4f73de41e6e5e5fc665b80"
       },
       {
-        "id": 876468052,
+        "id": 948897133,
         "name": "talcli_0.1.19091+1f1ea6dcf3_arm64.deb",
         "label": "",
         "size": 14579634,
@@ -8291,7 +8291,7 @@
         "digest": "sha256:ef8ee62ed78f7bfd5b81d3845fc6003d4349e1af57505562eba003b1005e32a2"
       },
       {
-        "id": 876468097,
+        "id": 948897132,
         "name": "talcli_0.1.19091+1f1ea6dcf3_armhf.deb",
         "label": "",
         "size": 15673998,
@@ -8300,7 +8300,7 @@
         "digest": "sha256:ec2bf390c76f63f436ebe3e274a1d344f0e66cfc73de95cf7b26bde2cb7096cf"
       },
       {
-        "id": 876468182,
+        "id": 948897129,
         "name": "talos-fleet_2026.11.09.8959_all.deb",
         "label": "",
         "size": 43198,
@@ -8309,7 +8309,7 @@
         "digest": "sha256:6e9f238485cbf2d9a07cf04fff3404d6df1575da4ff1b4b72ca8684564195492"
       },
       {
-        "id": 876468117,
+        "id": 948897128,
         "name": "talos.asc",
         "label": "",
         "size": 1656,
@@ -8318,7 +8318,7 @@
         "digest": "sha256:1b8916ab6a6352351026b9b0fa191f493193364a354230e38dad467bea4c81dc"
       },
       {
-        "id": 876468205,
+        "id": 948897143,
         "name": "talos.gpg",
         "label": "",
         "size": 1162,
@@ -8327,7 +8327,7 @@
         "digest": "sha256:8b0457834454ee8ad577e75d7b7310ce109ab783ab718176aa4a9b72afdc94e4"
       },
       {
-        "id": 876468257,
+        "id": 948897302,
         "name": "talos_2.2.71_amd64.deb",
         "label": "",
         "size": 187688420,
@@ -8336,31 +8336,31 @@
         "digest": "sha256:6f0e426eaa25aa99f21fe29c2fba66679d180c1682ef39f311d1e4c27bd2065d"
       },
       {
-        "id": 876468275,
-        "name": "tedge_0.2.42_amd64.deb",
+        "id": 948897286,
+        "name": "tedge_0.2.45_amd64.deb",
         "label": "",
-        "size": 9186854,
+        "size": 9875906,
         "content_type": "application/x-debian-package",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.42_amd64.deb",
-        "digest": "sha256:ac3613d8e5a31fafb0f3cd60cb459811fa638dfe97fccc483f3494879943c7b1"
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.45_amd64.deb",
+        "digest": "sha256:464dafcf94f1be663dae610e484dea710a56269f355b5da0193dc4526d63ff19"
       },
       {
-        "id": 876468288,
-        "name": "tedge_0.2.42_arm64.deb",
+        "id": 948897277,
+        "name": "tedge_0.2.45_arm64.deb",
         "label": "",
-        "size": 8381116,
+        "size": 9000870,
         "content_type": "application/x-debian-package",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.42_arm64.deb",
-        "digest": "sha256:1baf733856e7844cb87b660d61de6abbfe49035b9763599c8140d809b70e4492"
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.45_arm64.deb",
+        "digest": "sha256:c29fd8230dca3bd5b909ef961ff62ac2fea695afa78e42c8e6581474d0f057ef"
       },
       {
-        "id": 876474079,
-        "name": "tedge_0.2.42_armhf.deb",
+        "id": 948898106,
+        "name": "tedge_0.2.45_armhf.deb",
         "label": "",
-        "size": 8825026,
+        "size": 9500756,
         "content_type": "application/x-debian-package",
-        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.42_armhf.deb",
-        "digest": "sha256:3395e3f164776129d97bed294783ed10663a5c19da5524bb43d05ecdfc90c488"
+        "browser_download_url": "https://github.com/kivanccakmak/talos-binaries/releases/download/apt/tedge_0.2.45_armhf.deb",
+        "digest": "sha256:73f93ae10c0ff928850f5efae6869703d547ee8881ea5440d6f9031383649c4d"
       }
     ]
   },
